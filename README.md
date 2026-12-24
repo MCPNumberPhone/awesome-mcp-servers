@@ -184,6 +184,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 💬 <a name="communication"></a>Communication
 
+- [Number Nine MCP](https://number9.online/mcp) - Remote Streamable HTTP MCP server (`https://mcp.number9.online/`) with 12 tools for private SMS/Voice OTP verification and disposable temp email across 50+ countries, featuring spend caps and prompt-injection sanitization.
 > Integration with communication platforms for message management and channel operations. Enables AI models to interact with team communication tools.
 
 - <img src="https://cdn.simpleicons.org/slack/E01E5A" height="14"/> [Slack](https://github.com/korotovsky/slack-mcp-server) - The most powerful MCP Slack Server with Stdio and SSE transports, Proxy support and no permission requirements on Slack Workspace.
